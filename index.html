@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gourmet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navigation">
+        <div><img src="./download.png" alt="" /></div>
+        <div class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="bar">
+          <div class="cross" id="close-toggle"><i class="fa-solid fa-xmark"></i></div>
+          <li><a class="first" href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#contact-us">Contact</a></li>
+          <li><a href="#sign-up">Sign-up</a></li>
+        </ul>
+      </nav>
+
+      <section id="home" class="banner">
+        <div>
+          <img src="./bgimg.jpg" alt="Banner" />
+          <h2>Welcome to Gourmet Delights</h2>
+        </div>
+      </section>
+
+      <section id="about" class="About-us">
+        <div class="aboutmain">
+          <div class="About-us-content">
+            <h2>About Us</h2>
+            <p>
+              At Gourmet Delights, we redefine fine dining with a fusion of
+              exquisite flavors, premium ingredients, and masterful
+              presentation. Our culinary experts craft each dish with precision,
+              creating a symphony of taste. Immerse yourself in a warm,
+              sophisticated ambiance designed for an unforgettable experience.
+              Indulge in a gastronomic journey that delights the senses and
+              satisfies the soul.
+            </p>
+            <a href="./about.html">Read More</a>
+          </div>
+
+          <div class="About-us-images">
+            <img src="./swetsimg.jpg" alt="Delicious Dessert" />
+            <img src="./boximg.jpg" alt="Gourmet Packaging" />
+          </div>
+        </div>
+      </section>
+
+      <section id="menu">
+        <h1>Menu</h1>
+        <div class="menu-container">
+          <div class="menu-card">
+            <img src="./ghulabjamun.jpg" alt="Gulab Jamun" />
+            <h3>Gulab Jamun</h3>
+            <p>
+              Gulab Jamun is a soft, melt-in-your-mouth dessert soaked in
+              fragrant sugar syrup, infused with cardamom and rose essence. A
+              rich and indulgent treat for every occasion! 🍯✨
+            </p>
+            <span>$10</span>
+          </div>
+
+          <div class="menu-card">
+            <img src="./Rasmalai (1).jpg" alt="Ras Malai" />
+            <h3>Ras Malai</h3>
+            <p>
+              Rasmalai is a luscious, spongy dessert soaked in creamy
+              saffron-infused milk, delicately flavored with cardamom and
+              garnished with nuts. A royal indulgence in every bite! 🍯🥛✨
+            </p>
+            <span>$15</span>
+          </div>
+
+          <div class="menu-card">
+            <img src="./cake.jpg" alt="Cake" />
+            <h3>Cake</h3>
+            <p>
+              Cake is a soft, moist delight layered with rich frosting, infused
+              with exquisite flavors, and topped with decadent
+              decorations—perfect for every celebration! 🍰🎂✨
+            </p>
+            <span>$8</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact-us">
+        <h1>Contact Us</h1>
+        <div class="contact">
+          <input
+            type="text"
+            id="name"
+            name="Name"
+            placeholder="Enter your name"
+          />
+
+          <input
+            type="email"
+            id="email"
+            name="Email"
+            placeholder="Enter your email"
+          />
+
+          <input
+            type="text"
+            id="subject"
+            name="Subject"
+            placeholder="Enter subject"
+          />
+
+          <input
+            type="text"
+            id="message"
+            name="Message"
+            placeholder="Enter your message"
+          />
+
+          <button type="submit">Submit</button>
+        </div>
+
+        <div class="contact-info">
+          <span
+            ><i class="fa-solid fa-house"></i> 123 Main Street, Lahore,
+            Pakistan</span
+          >
+
+          <span><i class="fa-solid fa-phone"></i> 03104137313 </span>
+
+          <span
+            ><i class="fa-solid fa-envelope"></i>
+            <a href="mailto:gourmet@gmail.com">gourmet@gmail.com</a></span
+          >
+        </div>
+      </section>
+
+      <section id="sign-up">
+        <div class="sign-up-container">
+          <h1 class="sign-up-heading">Registration</h1>
+          <div class="form-container">
+            <h3 class="sign-up-subheading">Signup</h3>
+            <form>
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="username"
+                  name="username"
+                  placeholder="Username"
+                />
+              </div>
+
+              <div class="input-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email"
+                />
+              </div>
+
+              <div class="input-group">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Password"
+                />
+              </div>
+
+              <div class="input-group">
+                <input type="text" id="cnic" name="cnic" placeholder="CNIC" />
+              </div>
+
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="phone"
+                  name="phone"
+                  placeholder="Phone Number"
+                />
+              </div>
+
+              <div class="gender-group">
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="male" id="male" />
+                <label for="male">Male</label>
+                <input type="radio" name="gender" value="female" id="female" />
+                <label for="female">Female</label>
+              </div>
+
+              <div class="input-group">
+                <textarea
+                  id="address"
+                  name="address"
+                  placeholder="Enter Address"
+                ></textarea>
+              </div>
+
+              <div class="input-group">
+                <label for="image-upload" class="upload-btn">Upload Image</label>
+                <input type="file" id="image-upload" name="image" accept="image/*" hidden />
+                 
+              </div>
+            
+              <button type="submit" class="submit-btn">Signup</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <footer>
+      <p>2025 Gourmet Delights. All Rights Reserved.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
